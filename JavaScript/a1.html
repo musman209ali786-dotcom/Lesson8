@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Phone Contact</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"rel="stylesheet">
+        <style>
+            body {
+                background-color: lightgray;
+            }
+            h1 {
+                color: orange;
+            }
+            .card-label {
+                color: darkgray;
+                size: 10px;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+            pre {
+                color: darkgreen;
+                size: 11px;
+                font-family: Verdana;
+                padding: 12px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>
+                My Phone Contact
+            </h1>
+            <p>
+                This is my phone contact
+            </p>
+            <div class="card shadow-sm mv-3">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        Contact Details
+                    </h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><span class="card-label d-block">Name</span><strong id="name">-</strong></li> 
+                        <li class="list-group-item"><span class="card-label d-block">Phone</span><strong id="phone">-</strong></li>
+                        <li class="list-group-item"><span class="card-label d-block">School</span><strong id="school">-</strong></li>
+                        <li class="list-group-item"><span class="card-label d-block">City</span><strong id="city">-</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card shadow-sm mv-3">
+                <div class="card-body">
+                    <h5>
+                        Object
+                    </h5>
+                    <pre id="codeDisplay" class="bg-light p-3 rounded border md-0"></pre>
+                </div>
+            </div>
+        </div>
+        <script>
+            var myContact = {
+                name : "Usman",
+                phone : "028471641",
+                school : "Unique",
+                city : "Lahore"
+            };
+            var nameEI = document.getElementById("name");
+            var phoneEI = document.getElementById("phone");
+            nameEI.textContent = myContact.name;
+            phoneEI.textContent = myContact.phone;
+            var schoolEI = document.getElementById("school");
+            var cityEI = document.getElementById("city");
+            schoolEI.textContent = myContact["school"];
+            cityEI.textContent = myContact["city"];
+            var codeDisplay = document.getElementById(codeDisplay);
+            codeDisplay.textContent =
+
+            'var myContact = {\n' +
+
+            ' name: "' + myContact.name + '",\n' +
+
+            ' phone: "' + myContact.phone + '",\n' +
+
+            ' school: "' + myContact["school"] + '",\n' +
+
+            ' city: "' + myContact["city"] + '"\n' +
+
+            '};';
+        </script>
+    </body>
+</html>
