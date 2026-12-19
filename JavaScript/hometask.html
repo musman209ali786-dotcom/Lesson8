@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favourite Person</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <h2>My Favourite Person Profile</h2>
+
+    <p id="name"></p>
+    <p id="age"></p>
+    <p id="country"></p>
+    <p id="profession"></p>
+
+</div>
+
+<script>
+
+var person = {
+    name: "Abdul Sattar Edhi",
+    age: 88,
+    country: "Pakistan",
+    profession: "Humanitarian"
+};
+
+document.getElementById("name").innerHTML = "Name: " + person.name;
+document.getElementById("age").innerHTML = "Age: " + person["age"];
+document.getElementById("country").innerHTML = "Country: " + person.country;
+document.getElementById("profession").innerHTML = "Profession: " + person["profession"];
+
+</script>
+
+</body>
+</html>
