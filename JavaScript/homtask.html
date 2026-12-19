@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theme Park Program</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h2>My Theme Park</h2>
+
+<p id="rides"></p>
+<p id="ticket"></p>
+
+<script>
+
+var rides = ["Roller Coaster", "Ferris Wheel", "Bumper Cars"];
+
+var text = "";
+
+for (var i = 0; i < rides.length; i++) {
+    text += rides[i].toUpperCase() + "<br>";
+}
+
+document.getElementById("rides").innerHTML = text;
+
+var choice = 2;
+var price;
+
+switch (choice) {
+    case 1:
+        price = "Rs. 500";
+        break;
+
+    case 2:
+        price = "Rs. 300";
+        break;
+
+    case 3:
+        price = "Rs. 200";
+        break;
+
+    default:
+        price = "Invalid choice";
+}
+
+document.getElementById("ticket").innerHTML = "Ticket Price: " + price;
+
+</script>
+
+</body>
+</html>
