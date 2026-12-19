@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Javascript Functions</title>
+    </head>
+    <body>
+        <h2 style="text-align: center;">
+            JavaScript Functions
+        </h2>
+        <p style="text-align: center;">
+            Do a calculation and then display the result.
+        </p>
+        <p id="demo", style="text-align: center;"></p>
+        <script>
+            function add(a,b) {
+                return a + b;
+            }
+            function average(a,b) {
+                return add(a,b) / 2;
+            }
+            let result = average(10,20);
+            document.getElementById("demo").innerHTML = result;
+        </script>
+    </body>
+</html>
